@@ -34,12 +34,12 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Teléfono",
-      details: ["+34 123 456 789", "+34 987 654 321"],
+      details: ["+52 777 123 12 13", "+34 987 654 321"],
     },
     {
       icon: Mail,
       title: "Correo Electrónico",
-      details: ["info@upemor.edu", "admissions@upemor.edu"],
+      details: ["info@upemor.edu", "admissions-office@upemor.edu"],
     },
     {
       icon: Clock,
@@ -178,7 +178,7 @@ export default function Contact() {
                   <p className="text-foreground/80 text-sm mb-3">
                     Información sobre programas académicos y proceso de solicitud.
                   </p>
-                  <p className="text-sm font-medium text-accent">admissions@upemor.edu</p>
+                  <p className="text-sm font-medium text-accent">admissions-office@upemor.edu</p>
                 </Card>
 
                 <Card className="p-6 bg-secondary">
