@@ -34,7 +34,7 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Teléfono",
-      details: ["+34 123 456 789", "+34 987 654 321"],
+      details: ["+52 777 123 12 13", "+34 987 654 321"],
     },
     {
       icon: Mail,
