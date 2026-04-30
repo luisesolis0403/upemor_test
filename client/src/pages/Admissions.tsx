@@ -204,7 +204,7 @@ export default function Admissions() {
               <div className="text-center">
                 <Users className="w-8 h-8 text-accent mx-auto mb-3" />
                 <h3 className="font-semibold text-primary mb-2">Contacto</h3>
-                <p className="text-foreground/80">admissions@upemor.edu</p>
+                <p className="text-foreground/80">solis.lusien@gmail.com</p>
               </div>
             </div>
           </div>
